@@ -2,7 +2,7 @@
 
 頭の上に抱えたモノを、左右のゲートで「捨てる」か「残す」に振り分けながら走る、45秒の3Dランゲームです。最後に片付けタイプを診断します。スマホでもPCでも遊べます。
 
-**▶ 遊ぶ：https://あなたのユーザー名.github.io/danshari-run/**
+**▶ 遊ぶ：https://ha-ru-k.github.io/danshari-run/**
 
 <img src="images/start.jpg" width="260" alt="スタート画面"> <img src="images/play.jpg" width="260" alt="プレイ画面">
 
